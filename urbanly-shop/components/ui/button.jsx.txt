@@ -1,0 +1,17 @@
+export function Button({ children, ...props }) {
+  return (
+    <button
+      {...props}
+      style={{
+        padding: "8px 12px",
+        marginTop: "8px",
+        background: "black",
+        color: "white",
+        border: "none",
+        cursor: "pointer"
+      }}
+    >
+      {children}
+    </button>
+  );
+}
